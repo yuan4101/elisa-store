@@ -39,6 +39,7 @@ export const navItems: NavItem[] = [
       { label: "Peinetas", href: "/catalogo/peinetas" },
       { label: "Hairsticks", href: "/catalogo/hairsticks" },
       { label: "Pinzas", href: "/catalogo/pinzas" },
+      { label: "Aretes", href: "/catalogo/aretes" },
       { label: "Todos", href: "/catalogo" },
       //{ label: "Pañoletas", href: "/catalogo/pañoletas" },
       //{ label: "Cosmetiqueras", href: "/catalogo/cosmetiqueras" },

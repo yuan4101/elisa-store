@@ -3,6 +3,7 @@ export const TypeEnum = {
   PEINETA: 'Peineta',
   HAIRSTICK: 'Hairstick',
   PINZA: 'Pinza',
+  ARETES: 'Aretes',
 } as const;
 
 export type Type = (typeof TypeEnum)[keyof typeof TypeEnum];

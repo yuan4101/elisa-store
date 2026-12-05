@@ -11,9 +11,10 @@ import { EmptyState } from "@/components/ui/EmptyState";
 import { CatalogLoading } from "./CatalogLoading";
 import { CatalogError } from "./CatalogError";
 import { Product } from "../../producto/types/product";
+import { Type } from "@/types/type";
 
 interface CatalogProps {
-  productType: "Hairclip" | "Peineta" | "Hairstick" | "Pinza" | "all";
+  productType: Type | "all";
   showSeasons: boolean;
   showGripFilter: boolean;
   showPriceFilter: boolean;
